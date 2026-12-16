@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>web seisaku CAFE - MENU</title>
+        <meta name="description" content="ブレンドコーヒーとヘルシーなオーガニックフードを提供するカフェ">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ファビコン -->
+        <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <!-- リセットCSS -->
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+     <!-- Googleフォント -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+    
+    <!-- オリジナルCSS -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous-basic.min.css"
+          />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    </head>
+
+    <body>
+        <div class="sub-cover cover-menu">
+            <header class="page-header wrapper">
+                <h1 class="align-center">
+                    <a href="index.html"><img class="logo" src="images/home.png" alt="中野eスポーツカフェ ホーム"></a>
+                </h1>
+                <section class="hero-image-wrap">
+                   <img
+                    src="images/epc4.jpg"
+                    alt="eスポーツカフェ"
+                    class="hero-image">
+                </section>
+                <nav>
+                    <button class="btn-menu">Menu</button>
+                    <ul class="main-nav font-english">
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <h2 class="page-title font-english">Service</h2>
+        </div>
+
+        <main class="wrapper grid">
+            <div class="item">
+                <table class="item-table"data-aos="fade-up">
+                    <tr>
+                        <th>料金プラン</th>
+                        <th>普通席</th>
+                        <th>グループ席<br>（１名あたり）</th>
+                    </tr>
+                    <tr>
+                        <td>基本料金（１時間）</td>
+                        <td>600円</td>
+                        <td>700円</td>
+                    </tr>
+                    <tr>
+                        <td>延長料金（３０分）</td>
+                        <td>250円</td>
+                        <td>300円</td>
+                    </tr>
+                    <tr>
+                        <td>３時間パック</td>
+                        <td>1500円</td>
+                        <td>1800円</td>
+                    </tr>
+                    <tr>
+                        <td>６時間パック</td>
+                        <td>2600円</td>
+                        <td>3000円</td>
+                    </tr>
+                    <tr>
+                        <td>ナイトパック <br>（22時～翌8時）</td>
+                        <td>2000円</td>
+                        <td>2400円</td>
+                    </tr>
+                </table>
+                <table class="item-table"data-aos="fade-up">
+                    <tr>
+                        <th colspan="2">観覧エリア 1000円</th>
+                    </tr>
+                    
+                </table>
+        </main>
+        <section class="item-large">
+            <div>
+            <p>
+              ・普通席、グループ席利用の方はドリンクバー（20種類以上）、<br>
+            観覧エリアの料金を含めた金額となっております。<br>
+              ・料金は全て税込価格で表示しております。
+            </p>
+            </div>
+            
+        </section>
+
+
+        <footer class="page-footer">
+            <h3 class="heading-large font-english">Information</h3>
+            <table class="info">
+                <tr>
+                    <th>住所</th>
+                    <td>東京都中野区 ◯-◯ ◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>電話</th>
+                    <td>◯◯-◯◯◯◯-◯◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>24時間営業</td>
+                </tr>
+
+            </table>
+            <div class="copyright">
+                <small>&copy; 2010 WCB Cafe</small>
+            </div>
+        </footer>
+    </body>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/luminous-lightbox/2.3.2/luminous.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<script>
+ new LuminousGallery(document.querySelectorAll(".grid-gallery")); 
+ AOS.init();
+ </script>
+ <script>
+         const btn = document.querySelector(".btn-menu");
+         const nav = document.querySelector(".main-nav");
+
+         btn.addEventListener("click", () => {
+         nav.classList.toggle("open-menu");
+         if (btn.innerHTML === "Menu") {
+          btn.innerHTML = "Close";
+          } else {
+          btn.innerHTML = "Menu";
+         }
+          });
+       </script>
+</html>

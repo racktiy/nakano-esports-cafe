@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>web seisaku CAFE</title>
+        <meta name="description" content="中野坂上の中野eスポーツカフェ。集中できる普通席、仲間と盛り上がるグループ席、大型画面で楽しむeスポーツ観戦エリアを完備！仕事帰りや休日に、ハイスペック環境で最高のゲーム体験を。">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ファビコン -->
+        <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <!-- リセットCSS -->
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <!-- Googleフォント -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+        
+    <!-- オリジナルCSS -->
+        <link rel="stylesheet" href="css/style.css">
+
+    </head>
+
+    <body>
+
+        <div class="cover cover-home">
+            <header class="page-header wrapper">
+                <h1 class="align-center">
+                    <a href="index.html"><img class="logo" src="images/home.png" alt="中野eスポーツカフェ ホーム"></a>
+                </h1>
+                <section class="hero-image-wrap">
+                   <img
+                    src="images/epc6.jpg"
+                    alt="ゲーミングPC"
+                    class="hero-image">
+                </section>
+                <nav>
+                    <button class="btn-menu">Menu</button>
+                    <ul class="main-nav font-english">
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+
+    
+        <section class="about">
+            <p>
+                自宅のPCではFPSのフレームレートが安定しない」<br>
+                「賃貸の壁が薄く、夜間にボイスチャットで盛り上がれない」
+            </p>
+            <div class="about-box">
+            <p>
+                ——そんなあなたに——
+            </p>
+            <h1>
+                『中野eスポーツカフェ』
+            </h1>
+            </div>
+            <p>
+                一人で黙々とプレイできる普通席から、友人と騒げるグループ席、<br>
+                白熱のeスポーツ観覧エリアまで充実！<br>
+                中野坂上でeスポーツを楽しむなら中野eスポーツカフェへ。
+            </p>
+            
+            <div class="align-center">
+                <a class="btn" href="Service.html">料金を見る</a>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <h3 class="heading-large font-english">Information</h3>
+            <table class="info">
+                <tr>
+                    <th>住所</th>
+                    <td>東京都中野区 ◯-◯ ◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>電話</th>
+                    <td>◯◯-◯◯◯◯-◯◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>24時間営業</td>
+                </tr>
+                
+            </table>
+
+            <div class="copyright">
+                <small>&copy; 2010 WCB Cafe</small>
+            </div>
+        </footer>
+    </body>
+      <script>
+         const btn = document.querySelector(".btn-menu");
+         const nav = document.querySelector(".main-nav");
+
+         btn.addEventListener("click", () => {
+         nav.classList.toggle("open-menu");
+         if (btn.innerHTML === "Menu") {
+          btn.innerHTML = "Close";
+          } else {
+          btn.innerHTML = "Menu";
+         }
+          });
+       </script>
+
+     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+   
+    
+  </script>
+
+</html>

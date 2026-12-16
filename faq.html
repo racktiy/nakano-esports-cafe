@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>web seisaku CAFE - FAQ</title>
+        <meta name="description" content="WCBカフェによくあるご質問">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- ファビコン -->
+        <link rel="icon" type="image/png" href="images/favicon2.png">
+
+    <!-- リセットCSS -->
+        <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+
+    <!-- Googleフォント -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+
+    <!-- オリジナルCSS -->
+        <link rel="stylesheet" href="css/style.css">
+
+        <style>
+            /* FAQカバー画像 */
+            .cover-faq {
+                background-image:url(images/haikei4.png);
+            }
+
+            /* アコーディオン全体 */
+            .faq {
+                max-width: 736px;
+                margin: 0rem  auto 5rem;
+                padding: 0 1.5rem;
+            }
+            .faq h3{
+                font-size: 2rem;
+            }
+           
+            /* 1つのQ&Aブロック */
+            .accordion-item {
+                border-bottom: 3px solid #ffffff;
+            }
+
+            /* 質問ボタン */
+            .accordion-question {
+                width: 100%;
+                text-align: left;
+                border: none;
+                cursor: pointer;
+                padding: 1.25rem 2.5rem 1.25rem 0;
+                font-size: 1.2rem;
+                font-family: inherit;
+                color: #ffffff;
+                position: relative;
+                line-height: 1.6;
+                background-color: #313131;
+            }
+
+            /* 矢印アイコン */
+            .accordion-question::after {
+                content: "▼";
+                position: absolute;
+                right: 0.5rem;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 1.2rem;
+                color: #ffff36;
+                transition: transform 0.3s;
+            }
+
+            /* 開いたときに矢印を反転 */
+            .accordion-question.is-open::after {
+                transform: translateY(-50%) rotate(180deg);
+            }
+
+            /* 回答（初期状態：非表示） */
+            .accordion-answer {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.4s ease;
+                background-color: #313131;
+            }
+
+            /* 回答（開いた状態） */
+            .accordion-answer.is-open {
+                max-height: 300px;
+            }
+
+            .accordion-answer p {
+                padding: 0 0.5rem 1.25rem;
+                color: #ffffff;
+                line-height: 1.8;
+            }
+
+            /* Q / A ラベル */
+            .label-q,
+            .label-a {
+                display: inline-block;
+                font-family: 'Philosopher', sans-serif;
+                font-size: 1.2rem;
+                font-weight: bold;
+                margin-right: 0.5rem;
+            }
+            .label-q {
+                color: #ffff36;
+            }
+            .label-a {
+                color: #ffff36;
+            }
+            @media (min-width: 800px) {
+                .faq {
+                max-width: 736px;
+                margin: 30rem  auto 5rem;
+                padding: 0 1.5rem;
+            }
+            .cover-faq {
+                background-image: url(images/haikei6.png);
+                background-size: cover;
+                background-position: 0 -1rem;
+            }
+
+            
+            .faq h3{
+                font-size: 3rem;
+            }
+           
+            /* 1つのQ&Aブロック */
+            .accordion-item {
+                border-bottom: 3px solid #ffffff;
+            }
+
+            /* 質問ボタン */
+            .accordion-question {
+                width: 100%;
+                text-align: left;
+                border: none;
+                cursor: pointer;
+                padding: 1.25rem 2.5rem 1.25rem 0;
+                font-size: 1.2rem;
+                font-family: inherit;
+                color: #ffffff;
+                position: relative;
+                line-height: 1.6;
+                background-color: #313131;
+            }
+
+            /* 矢印アイコン */
+            .accordion-question::after {
+                content: "▼";
+                position: absolute;
+                right: 0.5rem;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 1.2rem;
+                color: #ffff36;
+                transition: transform 0.3s;
+            }
+
+            /* 開いたときに矢印を反転 */
+            .accordion-question.is-open::after {
+                transform: translateY(-50%) rotate(180deg);
+            }
+
+            /* 回答（初期状態：非表示） */
+            .accordion-answer {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.4s ease;
+                background-color: #313131;
+            }
+
+            /* 回答（開いた状態） */
+            .accordion-answer.is-open {
+                max-height: 300px;
+            }
+
+            .accordion-answer p {
+                padding: 0 0.5rem 1.25rem;
+                color: #ffffff;
+                line-height: 1.8;
+            }
+
+            /* Q / A ラベル */
+            .label-q,
+            .label-a {
+                display: inline-block;
+                font-family: 'Philosopher', sans-serif;
+                font-size: 1.2rem;
+                font-weight: bold;
+                margin-right: 0.5rem;
+            }
+            .label-q {
+                color: #ffff36;
+            }
+            .label-a {
+                color: #ffff36;
+            }
+        }
+        </style>
+    </head>
+
+    <body>
+        <div class="sub-cover cover-faq">
+            <header class="page-header wrapper">
+                <h1 class="align-center">
+                    <a href="index.html"><img class="logo" src="images/home.png" alt="中野eスポーツカフェ ホーム"></a>
+                </h1>
+                <section class="hero-image-wrap">
+                   <img
+                    src="images/epc5.jpg"
+                    alt="ゲーミングPC"
+                    class="hero-image">
+                </section>
+                <nav>
+                    <button class="btn-menu">Menu</button>
+                    <ul class="main-nav font-english">
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="Service.html">Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <h2 class="page-title font-english">FAQ</h2>
+        </div>
+
+        <main class="faq">
+            <section>
+                <h3 class="heading-medium font-english" style="margin-bottom: 2rem;">よくあるご質問</h3>
+
+                <div class="accordion-item">
+                    <button class="accordion-question">
+                        <span class="label-q">Q.</span>自分のデバイス（マウス・キーボード・コントローラー等）は持ち込めますか？
+                    </button>
+                    <div class="accordion-answer">
+                        <p><span class="label-a">A.</span>はい、お持ち込みいただけます。USB接続のデバイスであれば自由に接続可能です。ただし、設定変更用の専用ソフトウェアをインストールされた場合や変更した設定は、PCの再起動時に初期化されますのでご注意ください。</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-question">
+                        <span class="label-q">Q.</span>ゲームのアカウントは貸し出してもらえますか？
+                    </button>
+                    <div class="accordion-answer">
+                        <p><span class="label-a">A.</span>アカウントの貸し出しは行っておりません。SteamやRiot Gamesなど、プレイしたいタイトルのアカウントおよび有料ゲームの購入データはお客様ご自身でご用意ください。なお、PCのログアウト（再起動）時にログイン情報やデータは自動で消去されます。</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-question">
+                        <span class="label-q">Q.</span>遊びたいゲームがPCにインストールされていない場合はどうすればよいですか？
+                    </button>
+                    <div class="accordion-answer">
+                        <p><span class="label-a">A.</span>主要なタイトルはあらかじめインストール済みですが、未導入のゲームもご自身のアカウントを使って自由にダウンロード・インストールしていただけます。</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-question">
+                        <span class="label-q">Q.</span>初回利用時に身分証明書や会員登録は必要ですか？
+                    </button>
+                    <div class="accordion-answer">
+                        <p><span class="label-a">A.</span>ご利用時に公的機関発行の本人確認書類（運転免許証、マイナンバーカード、学生証、パスポートなど）のご提示が必要です。なお、各都道府県の条例により、18歳未満のお客様は22時〜翌朝5時（地域により23時〜翌4時）の時間帯はご利用いただけません。<br>
+                        会員登録は必須ではございませんが、イベントやお得な情報などの発信をしておりますので登録をおすすめしております。</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-question">
+                        <span class="label-q">Q.</span>席の事前予約はできますか？
+                    </button>
+                    <div class="accordion-answer">
+                        <p><span class="label-a">A.</span>はい。お電話にて対応させていただいております。普通席、グループ席は数に限りがありますのでご案内ができない場合がございますが、予めご了承ください。</p>
+                    </div>
+                </div>
+
+            </section>
+
+            <div class="align-center" style="margin-top: 3rem;">
+                <a class="btn" href="contact.html">その他のお問い合わせ</a>
+            </div>
+        </main>
+
+        <footer class="page-footer">
+            <h3 class="heading-large font-english">Information</h3>
+            <table class="info">
+                <tr>
+                    <th>住所</th>
+                    <td>東京都中野区 ◯-◯ ◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>電話</th>
+                    <td>◯◯-◯◯◯◯-◯◯◯◯</td>
+                </tr>
+                <tr>
+                    <th>営業時間</th>
+                    <td>24時間営業</td>
+                </tr>
+                
+            </table>
+            <div class="copyright">
+                <small>&copy; 2010 WCB Cafe</small>
+            </div>
+        </footer>
+
+        <script>
+            const q0 = document.querySelectorAll(".accordion-question")[0];
+            const q1 = document.querySelectorAll(".accordion-question")[1];
+            const q2 = document.querySelectorAll(".accordion-question")[2];
+            const q3 = document.querySelectorAll(".accordion-question")[3];
+            const q4 = document.querySelectorAll(".accordion-question")[4];
+           
+            q0.addEventListener("click", function() {
+                q0.nextElementSibling.classList.toggle("is-open");
+                q0.classList.toggle("is-open");
+            });
+            q1.addEventListener("click", function() {
+                q1.nextElementSibling.classList.toggle("is-open");
+                q1.classList.toggle("is-open");
+            });
+            q2.addEventListener("click", function() {
+                q2.nextElementSibling.classList.toggle("is-open");
+                q2.classList.toggle("is-open");
+            });
+            q3.addEventListener("click", function() {
+                q3.nextElementSibling.classList.toggle("is-open");
+                q3.classList.toggle("is-open");
+            });
+            q4.addEventListener("click", function() {
+                q4.nextElementSibling.classList.toggle("is-open");
+                q4.classList.toggle("is-open");
+            });
+           
+        </script>
+    </body>
+    <script>
+         const btn = document.querySelector(".btn-menu");
+         const nav = document.querySelector(".main-nav");
+
+         btn.addEventListener("click", () => {
+         nav.classList.toggle("open-menu");
+         if (btn.innerHTML === "Menu") {
+          btn.innerHTML = "Close";
+          } else {
+          btn.innerHTML = "Menu";
+         }
+          });
+       </script>
+</html>
