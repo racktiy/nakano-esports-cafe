@@ -565,6 +565,9 @@ iframe {
 .location-info .info {
     padding: 0;
 }
+.location-info td{
+    font-size: 14px;
+}
 
 /* お問い合わせ */
 .email {
